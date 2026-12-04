@@ -1,3 +1,7 @@
+<!-- kg-portfolio-pt-cover-v2 -->
+<p align="center"><a href="https://kgasil.github.io/portfolio/"><img src="https://raw.githubusercontent.com/Kgasil/Kgasil/main/assets/personal-portfolio-kg.svg" alt="Portfólio profissional — Kaio Gabriel da Silva" width="900"></a></p>
+<p align="center"><a href="https://kgasil.github.io/portfolio/">Portfólio</a> · <a href="https://kgasil.github.io/portfolio/resume.html">Currículo</a> · <a href="https://kgasil.github.io/portfolio/cases.html">Estudos de caso</a> · <a href="https://kgasil.github.io/nexus/">Nexus</a></p>
+
 # Olá, eu sou o Kaio Gabriel 
 
 São José dos Campos, SP · Casado.
@@ -41,7 +45,7 @@ O escudo institucional preserva as quatro cores laterais e o núcleo branco; Rub
 
 | Projeto | Marco público 1.0 |
 | --- | --- |
-| [Genesis](https://github.com/Kgasil/genesis) | Acervo editorial de 75 PDFs privados e [biblioteca interativa](https://kgasil.github.io/genesis/biblioteca.html), sem cursos ou certificados · [Genesis Mini — complemento gratuito](https://kgasil.github.io/genesis/mini/) · [Instalar extensão / Install extension](https://kgasil.github.io/genesis/#instalar-extensao) |
+| [Genesis](https://github.com/Kgasil/genesis) | Acervo editorial de 115 documentos privados (75 originais e 40 de expansão; homologação acadêmica pendente) e [biblioteca interativa](https://kgasil.github.io/genesis/biblioteca.html), sem cursos ou certificados · [Genesis Mini — complemento gratuito](https://kgasil.github.io/genesis/mini/) · [Instalar extensão / Install extension](https://kgasil.github.io/genesis/#instalar-extensao) |
 | [Rubedo](https://github.com/Kgasil/rubedo) | [Public Lab 1.0](https://kgasil.github.io/rubedo/), marco 01; pesquisa aplicada, simulação, otimização e experimentos reproduzíveis · [Mini Lab](https://kgasil.github.io/rubedo/mini/) · [Instalar extensão](https://kgasil.github.io/rubedo/#instalar) |
 | [Argus](https://github.com/Kgasil/argus) | [Laboratório público de IA](https://kgasil.github.io/argus/), base técnica V10.2; [Argus Mini](https://kgasil.github.io/argus/mini/) é uma amostra complementar gratuita, sem alterar o marco original. · [Instalar extensão](https://kgasil.github.io/argus/#instalar-extensao) |
 | [Aeris](https://github.com/Kgasil/aeris) | Extensão 1.0.0, 16 ferramentas; [tutorial e instalação](https://github.com/Kgasil/aeris/tree/main/extension); Desktop RC1 |
