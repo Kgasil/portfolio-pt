@@ -11,7 +11,9 @@ Estudante de Engenharia de Produção na UNIVESP (conclusão prevista em dezembr
 Os projetos abaixo são demonstrações de portfólio e aprendizado, não sistemas comprovadamente implantados em produção. Atualmente estudo fundamentos de Python e IA aplicada.
 
 
-## Projetos empresariais / Enterprise projects
+## Criações independentes da K&G Vision / Independent creations by K&G Vision
+
+K&G Vision é a marca; o ecossistema GRAAL reúne exclusivamente Genesis, Rubedo, Argus, Aeris e Lilium. Nexus e Vinculum são criações independentes da marca, fora desse ecossistema. / K&G Vision is the brand; GRAAL comprises only Genesis, Rubedo, Argus, Aeris and Lilium. Nexus and Vinculum are independent creations outside that ecosystem.
 
 | Projeto / Project | Apresentação / Presentation | README público / Public README |
 | --- | --- | --- |
@@ -34,7 +36,7 @@ Código operacional privado; demonstrações públicas ilustrativas. / Private o
 
 
 <!-- kg-nexus-case-v1 -->
-## Nexus — Resultado empresarial do GRAAL / GRAAL enterprise outcome
+## Nexus — Criação independente / Independent creation
 
 <!-- nexus-lab-v4 -->
 **Nexus Lab v4 · Integração e Transformação / Integration & Transformation** — [Experimentar / Try the laboratory](https://kgasil.github.io/nexus/#demo)
