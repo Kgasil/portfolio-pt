@@ -10,6 +10,16 @@ Estudante de Engenharia de Produção na UNIVESP (conclusão prevista em dezembr
 
 Os projetos abaixo são demonstrações de portfólio e aprendizado, não sistemas comprovadamente implantados em produção. Atualmente estudo fundamentos de Python e IA aplicada.
 
+
+## Projetos empresariais / Enterprise projects
+
+| Projeto / Project | Apresentação / Presentation | README público / Public README |
+| --- | --- | --- |
+| **Nexus** — Integration & Transformation | [Site](https://kgasil.github.io/nexus/) | [Documentação / Overview](https://github.com/Kgasil/kgasil.github.io/tree/main/nexus) |
+| **Vinculum** — Connection & Automation | [Site](https://kgasil.github.io/vinculum/) | [Documentação / Overview](https://github.com/Kgasil/kgasil.github.io/tree/main/vinculum) |
+
+Código operacional privado; demonstrações públicas ilustrativas. / Private operational source; illustrative public demonstrations.
+
 <!-- kg-personal-portfolio-v1 -->
 
 **KG Professional Portfolio 1.0** — [Site pessoal / Personal website](https://kgasil.github.io/portfolio/) · [Currículo / Résumé](https://kgasil.github.io/portfolio/resume.html) · [Estudos de caso / Case studies](https://kgasil.github.io/portfolio/cases.html) · [Laboratório / Interactive lab](https://kgasil.github.io/portfolio/lab.html)
