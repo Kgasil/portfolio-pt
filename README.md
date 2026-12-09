@@ -128,4 +128,7 @@ Projeto comercial multissetorial da K&G Vision: automação de atendimento, vend
 
 ## Iris — Human-Centered AI Assistance
 
+<p align="center"><a href="https://kgasil.github.io/iris/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/iris/assets/iris.svg" width="110" alt="Iris"></a></p>
+
+
 Uma solução empresarial simples de assistência por IA que acompanha você, ajuda no desenvolvimento pessoal e profissional, esclarece dúvidas e apoia tarefas cotidianas, com voz e percepção da tela autorizada. Acessibilidade desde a concepção. / A simple business AI assistance solution that stays with you, supports personal and professional growth, answers questions and helps with everyday tasks, using voice and authorized screen context. Accessibility by design. Projeto em concepção; sem aplicativo operacional. / Concept stage; no operational app.
