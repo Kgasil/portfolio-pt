@@ -128,4 +128,4 @@ Projeto comercial multissetorial da K&G Vision: automação de atendimento, vend
 
 ## Iris — Human-Centered AI Assistance
 
-Projeto em concepção: assistência conversacional contextual em tempo real, com voz, tela autorizada e acessibilidade desde a concepção. / Concept-stage real-time contextual AI assistance, with voice, authorized screen and accessibility by design. No operational application.
+Uma solução empresarial simples de assistência por IA que acompanha você, ajuda no desenvolvimento pessoal e profissional, esclarece dúvidas e apoia tarefas cotidianas, com voz e percepção da tela autorizada. Acessibilidade desde a concepção. / A simple business AI assistance solution that stays with you, supports personal and professional growth, answers questions and helps with everyday tasks, using voice and authorized screen context. Accessibility by design. Projeto em concepção; sem aplicativo operacional. / Concept stage; no operational app.
