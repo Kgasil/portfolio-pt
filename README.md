@@ -13,12 +13,13 @@ Os projetos abaixo são demonstrações de portfólio e aprendizado, não sistem
 
 ## Criações independentes da K&G Vision / Independent creations by K&G Vision
 
-K&G Vision é a marca; o ecossistema GRAAL reúne exclusivamente Genesis, Rubedo, Argus, Aeris e Lilium. Nexus e Vinculum são criações independentes da marca, fora desse ecossistema. / K&G Vision is the brand; GRAAL comprises only Genesis, Rubedo, Argus, Aeris and Lilium. Nexus and Vinculum are independent creations outside that ecosystem.
+K&G Vision é a marca; o ecossistema GRAAL reúne exclusivamente Genesis, Rubedo, Argus, Aeris e Lilium. Nexus, Vinculum e Iris são criações independentes da marca, fora desse ecossistema. / K&G Vision is the brand; GRAAL comprises only Genesis, Rubedo, Argus, Aeris and Lilium. Nexus, Vinculum and Iris are independent creations outside that ecosystem.
 
 | Projeto / Project | Apresentação / Presentation | README público / Public README |
 | --- | --- | --- |
 | **Nexus** — Integration & Transformation | [Site](https://kgasil.github.io/nexus/) | [Documentação / Overview](https://github.com/Kgasil/kgasil.github.io/tree/main/nexus) |
 | **Vinculum** — Connection & Automation | [Site](https://kgasil.github.io/vinculum/) | [Documentação / Overview](https://github.com/Kgasil/kgasil.github.io/tree/main/vinculum) |
+| **Iris** — Human-Centered AI Assistance | [Site](https://kgasil.github.io/iris/) | [Documentação / Overview](https://github.com/Kgasil/kgasil.github.io/tree/main/iris) |
 
 Código operacional privado; demonstrações públicas ilustrativas. / Private operational source; illustrative public demonstrations.
 
@@ -123,3 +124,8 @@ O marco 1.0 identifica entregas públicas distintas, não versões estáveis de 
 Projeto comercial multissetorial da K&G Vision: automação de atendimento, vendas, manutenção, reparos e agendamentos pelo WhatsApp. Pré-lançamento com demonstrações ilustrativas e consultas comerciais abertas; sem resultados comerciais medidos nem integração real homologada. / Multi-industry commercial initiative: WhatsApp automation for customer service, sales, maintenance, repairs and scheduling. Pre-launch with illustrative demos and business inquiries open; no measured commercial outcomes or approved live integration.
 
 [Site / Website](https://kgasil.github.io/vinculum/) · [Roadmap](https://github.com/Kgasil/kgasil.github.io/blob/main/vinculum/README.md)
+
+
+## Iris — Human-Centered AI Assistance
+
+Projeto em concepção: assistência conversacional contextual em tempo real, com voz, tela autorizada e acessibilidade desde a concepção. / Concept-stage real-time contextual AI assistance, with voice, authorized screen and accessibility by design. No operational application.
